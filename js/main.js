@@ -14,10 +14,13 @@ const volume = document.getElementById("volume");
 // Song titles
 const songs = [
 	"Tiro Tiro - Dj Andy Palacios",
+	"Quien Dice - El albañil cumbiero",
+	"Amigos Traigan Cerveza - Los Ronisch",
 	"Oye mujer - Fenix de Fuego",
 	"Mi corazon es un vagabundo - Arce",
 	"Ya No Queda Nada - Los Hermanos Medina",
 	"Como Te Extraño Mi Amor - Voltaje",
+	"Despues de ti - Los del fuego",
 	"Asi fue - Fenix de Fuego",
 	"A Escondidas - Los Hermanos Medina",
 	"Mi Dulce Amor - America Luz",
@@ -25,13 +28,13 @@ const songs = [
 	"Secreto De Amor - Los Hermanos Medina",
 	"Llorando se Fue - Big Star de Colombia",
 	"Eres picaflor - Son Master",
+	"Que Lloro - El albañil cumbiero",
 	"Te Amo - Néctar De Colombia",
 	"Nunca es suficiente - Los Angeles Azules",
 	"A raticos - Los Hermanos Medina",
 	"Mi tonto Amor - Dianey Hoyos",
 	"Amor prestado - Arce",
 	"Paloma Ajena - Agua Marina",
-	"Amigos Traigan Cerveza - Los Ronisch",
 	"Estado Civil Amantes - Los Hermanos Medina",
 	"Louie Louie - Ary Rumberos Arce Cumbia Fenix de Fuego",
 	"Tu tienes la culpa - Cumbia Kalle",
@@ -55,7 +58,8 @@ function loadSong(song) {
 	title.innerText = `${song}`;
 	audio.src = `./assets/audio/${song}.m4a`;
 	cover.src = `./assets/img/${song}.jpeg`;
-    console.log(audio.src);
+
+	document.body.classList.remove("playing"); // 🔥 reset visual
 }
 
 //Event listeners
